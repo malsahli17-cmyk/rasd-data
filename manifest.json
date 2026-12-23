@@ -22,7 +22,7 @@
       "id": "fiqh-usul-master",
       "name": "ماجستير الفقه وأصوله",
       "degree": "الماجستير",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "programs/fiqh-usul-master.json",
       "templateId": "ncaaa-course-report-v1",
       "coursesCount": 15,
