@@ -2,10 +2,10 @@
   "id": "fiqh-usul-master",
   "name": "ماجستير الفقه وأصوله",
   "degree": "الماجستير",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "updatedAt": "2026-12-23",
   "defaultLocation": "الغاط",
-  "defaultTarget": 70,
+  "defaultTarget": 78,
   "guidanceDomains": {
     "الاختبارات الشفوية": [
       "ع",
