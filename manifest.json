@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23",
+  "defaultTarget": 70,
+  "institution": {
+    "university": "جامعة المجمعة",
+    "college": "كلية الشريعة والقانون",
+    "defaultLocation": "الغاط"
+  },
+  "programs": [
+    {
+      "id": "sharia-bachelor",
+      "name": "بكالوريوس الشريعة",
+      "degree": "البكالوريوس",
+      "version": "1.0.0",
+      "file": "programs/sharia-bachelor.json",
+      "templateId": "ncaaa-course-report-v1",
+      "coursesCount": 46,
+      "sha256": "5e6c55f8de351953f9a4b1ca9adbfe880d521d0a8674a8cc14b56bfef16d4278"
+    }
+  ],
+  "templates": [
+    {
+      "id": "ncaaa-course-report-v1",
+      "name": "قالب تقرير المقرر المعتمد (هيئة تقويم التعليم والتدريب)",
+      "version": "1.0.0",
+      "file": "templates/course-report-ncaaa.docx",
+      "sha256": "e11edbe61f9551833ce06c2c1ed46488b003c9f3d50e4e08c396e4d89f77c011"
+    }
+  ]
+}
