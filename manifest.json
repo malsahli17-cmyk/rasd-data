@@ -17,6 +17,16 @@
       "templateId": "ncaaa-course-report-v1",
       "coursesCount": 46,
       "sha256": "5e6c55f8de351953f9a4b1ca9adbfe880d521d0a8674a8cc14b56bfef16d4278"
+    },
+    {
+      "id": "fiqh-usul-master",
+      "name": "ماجستير الفقه وأصوله",
+      "degree": "الماجستير",
+      "version": "1.0.0",
+      "file": "programs/fiqh-usul-master.json",
+      "templateId": "ncaaa-course-report-v1",
+      "coursesCount": 15,
+      "sha256": "5d3d4e78bdea1ebf687bfcb68552f8d9d0fdb4f12ba10bcca5852181f34b6bb8"
     }
   ],
   "templates": [
