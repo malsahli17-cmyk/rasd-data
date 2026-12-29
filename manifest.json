@@ -28,6 +28,17 @@
       "coursesCount": 15,
       "sha256": "5d3d4e78bdea1ebf687bfcb68552f8d9d0fdb4f12ba10bcca5852181f34b6bb8"
     }
+    ,
+    {
+      "id": "islamic-studies-bachelor",
+      "name": "بكالوريوس الدراسات الإسلامية",
+      "degree": "البكالوريوس",
+      "version": "1.0.2",
+      "file": "programs/islamic-studies-bachelor.json",
+      "templateId": "ncaaa-course-report-v1",
+      "coursesCount": 1,
+      "sha256": "d279b9dcce09318278988765cd8488ca5ee540fc7d79cc0735e03f8756799a54"
+    }
   ],
   "templates": [
     {
